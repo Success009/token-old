@@ -1,4 +1,4 @@
-# old-token
+# token-old
 
 Old, unmaintained project. No longer developed.
 
